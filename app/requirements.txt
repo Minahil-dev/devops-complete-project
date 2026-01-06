@@ -1,0 +1,5 @@
+
+# This file lists all Python dependencies for the Flask app
+
+flask==2.3.3  
+
